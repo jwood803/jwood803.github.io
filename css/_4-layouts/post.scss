@@ -216,6 +216,80 @@
     border-left: 3px solid $callout-caution;
     background: rgba($callout-caution, .1);
   }
+
+  /* Footnotes / citations (kramdown [^1] syntax) */
+  sup[role="doc-noteref"] {
+    line-height: 0;
+
+    a.footnote {
+      padding: 0 2px;
+      font-size: 12px;
+      font-weight: 700;
+      color: $brand-color;
+      border-bottom: none;
+
+      &::before { content: "["; }
+      &::after { content: "]"; }
+
+      &:hover {
+        color: $text-color;
+      }
+    }
+  }
+
+  .footnotes {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid rgba($text-color, .1);
+    font-size: 14px;
+    line-height: 1.6;
+    color: $gray;
+
+    &::before {
+      content: "References";
+      display: block;
+      margin-bottom: 16px;
+      font-family: $heading-font-family;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: $text-color;
+    }
+
+    ol {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+      scroll-margin-top: 100px;
+
+      &::marker {
+        font-weight: 700;
+        color: $brand-color;
+      }
+
+      &:target {
+        color: $text-color;
+      }
+
+      p {
+        margin-bottom: 0;
+      }
+    }
+
+    a.reversefootnote {
+      margin-left: 4px;
+      border-bottom: none;
+      color: $brand-color;
+
+      &:hover {
+        color: $text-color;
+      }
+    }
+  }
 }
 
 /* Post Share */
