@@ -10,6 +10,7 @@ tags:
 - mcp
 - ai
 - ".NET"
+- debugging
 date: 2026-12-02 22:25 -0500
 ---
 The ability to build your own AI tools has been moving just as fast as the AI capabilities and models themselves. Not too long ago LLMs like Claude and ChatGPT could only give you output that you would have to manually do something with outside of the chat application. Or you'd have to paste in any outside data into the chat if you wanted it to use it for any insights. With MCP you can now make the LLMs act on your behalf to read and even write data to your own applications.
