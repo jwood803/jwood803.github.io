@@ -2,6 +2,7 @@
 layout: post
 title: Best Books for New Engineering Managers
 featured: true
+affiliate: true
 image: "/images/new-manager-books-header.png"
 description: Four books that helped me move from developer to engineering manager,
   with lessons on 1:1s, feedback, and building psychological safety on your team.
@@ -31,7 +32,7 @@ Hawk also goes through culture when building teams. We all think about culture i
 Trust is important and shows up in a big way: psychological safety. If your team members aren't willing to come to you for something that is wrong or broken, then who else could they go to? As the team's leader, you should make sure everyone is comfortable coming to you, whether they simply disagree on a technical direction or they realize they just broke prod, and it needs to get fixed. When they are vulnerable they will ask for help when they need it and trust you to help them. Ownership means giving each person on your team something that is theirs, whether it's an area within the product or a specific part of the code. Knowing they have full ownership is a way to trust them, and they will put more into it since they know they own it. 
 
 ## Radical Candor by Kim Scott
-Radical Candor is one of the books that really helped me out, not only for how to give better feedback, but also how to conduct better 1:1s. The feedback, the book mentions, doesn't always have to be negative. It's just as important to give feedback on the actions your team does that you want more of, not just the actions you want less of. A lot of other posts about this book go over the [four quadrants of radical candor](https://www.radicalcandor.com/our-approach), so I won't go into it here. While that's mostly what people tend to talk about there are other aspects from this book that hit just as hard if not harder.
+[Radical Candor](https://link.amazon/B032CXERN) is one of the books that really helped me out, not only for how to give better feedback, but also how to conduct better 1:1s. The feedback, the book mentions, doesn't always have to be negative. It's just as important to give feedback on the actions your team does that you want more of, not just the actions you want less of. A lot of other posts about this book go over the [four quadrants of radical candor](https://www.radicalcandor.com/our-approach), so I won't go into it here. While that's mostly what people tend to talk about there are other aspects from this book that hit just as hard if not harder.
 
 Another thing this book makes sure you learn is that it's actually good for your team to give you feedback, even criticism. Scott even specifically says to "make it not just safe but natural to criticize you." This ties back to Ryan Hawk's point about leading yourself, and getting this feedback from your team is one of the best ways to do that. Besides, how can you get better at being a manager if you don't get feedback on where you can improve? And who better to give you that feedback than your team?
 
@@ -61,6 +62,12 @@ After that, there are several items to talk about in subsequent 1:1 meetings:
 - Feedback for you as their manager
 
 But always remember that the 1:1 meeting is for your team, not for you. It is *not* a status update meeting. That's what the [standup meetings]({% post_url 2016/11/7/2016-11-08-are-daily-status-meetings-still-needed %}) are for. The 1:1s are for your team members to improve, get or give feedback, and to talk about how to grow in their career. And it's a safe space for them to be open about things that may be bothering them. There may be conversations where they get into personal areas. Just remember that you aren't a therapist and there's only so much support you can give. It's good to know that they may be having issues with their significant other as that could affect their productivity, but try not to diagnose or offer unsolicited advice.
+
+## Books in this post
+- [Welcome to Management](https://link.amazon/B072iSBPz) by Ryan Hawk
+- [Radical Candor](https://link.amazon/B032CXERN) by Kim Scott
+- [Team Intelligence](https://link.amazon/B0iZJJLyJ) by Jon Levy
+- [Become an Effective Software Engineering Manager](https://link.amazon/B0ey5e1kg) by James Stanier
 
 ---
 
