@@ -1,7 +1,6 @@
 ---
 layout: post
 title: 'File-Based Apps in .NET 10: C# Without the Ceremony'
-featured: true
 image: "/images/no-csproj-header.png"
 description: Build a URL uptime checker in a single C# file with .NET 10 file-based
   apps. No project or solution needed, plus NuGet packages.

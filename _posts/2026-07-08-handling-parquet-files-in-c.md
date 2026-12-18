@@ -1,6 +1,5 @@
 ---
 layout: post
-featured: true
 affiliate: true
 image: "/images/parquet-post.jpg"
 title: How to Handle Big Data Files in C# with Parquet.NET

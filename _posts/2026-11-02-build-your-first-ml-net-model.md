@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Build Your First ML.NET Model All in One C# File
-featured: true
 description: New to ML.NET? Train, evaluate and save your first regression model in
   one C# file, with fixes for the common errors you'll run into.
 image: "/images/ml-in-csharp-header.png"

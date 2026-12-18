@@ -1,6 +1,5 @@
 ﻿---
 layout: post
-featured: true
 title: "Why C# is Still Worth Learning Today"
 date: 2017-05-22
 categories: 

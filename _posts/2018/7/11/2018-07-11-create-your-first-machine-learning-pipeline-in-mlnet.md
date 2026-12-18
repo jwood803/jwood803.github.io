@@ -1,6 +1,5 @@
 ﻿---
 layout: post
-featured: true
 title: "Create Your First Machine Learning Pipeline in ML.NET"
 date: 2018-07-11
 categories: 
