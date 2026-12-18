@@ -29,3 +29,14 @@ include:
 
 sass:
   style: compressed
+
+#-------------------------------
+# New drafts
+# Starting front matter for: bundle exec jekyll draft "Post title"
+jekyll_compose:
+  default_front_matter:
+    drafts:
+      description:
+      image:
+      tags:
+      affiliate: false # set to true if the post has affiliate links
