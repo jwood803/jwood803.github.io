@@ -1,8 +1,8 @@
 #-------------------------------
 # Site Settings
-title: Jon Wood's Blog
+title: Jon Wood
 logo: # You can add own logo. For example '/images/logo.png'.
-description: Jon's blog to share anything that he learns in .NET, machine learning, and AI.
+description: Jon's blog to share anything that he learns in machine learning, and AI with .NET and C#.
 
 
 #-------------------------------
@@ -21,7 +21,7 @@ menu-settings:
 # Author Settings
 author:
   name: Jonathan Wood
-
+  avatar: /images/jon-wood-avatar.jpg
 
 #-------------------------------
 # Hero Settings
