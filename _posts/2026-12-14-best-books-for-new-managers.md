@@ -12,15 +12,8 @@ tags:
 - career-development
 - team-development
 date: 2026-12-14 22:47 -0500
-youtube_id: BrIRdbvOmhc
-video_date: 2026-12-21
-video_duration: PT6M38S
 ---
 I remember when I was a junior developer and I always thought that I'd never be a manager. I couldn't tell people what to do. Nor could I give critical feedback to anyone. I'm a very laid-back person, so things tend to not bother me, which led me to avoid conflict. But just a few years ago, when I became a tech lead, I started delegating some tasks and giving coaching and mentorship advice. The more I did it and the more it was helping my new and junior developers on the team, the more I enjoyed it. That's when I decided I could be a team lead, a manager, or better yet a leader.
-
-Prefer video? Here's the video version:
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BrIRdbvOmhc" title="Best Books for New Managers" frameborder="0" allowfullscreen></iframe>
 
 Making the transition from a software engineer to a team lead or engineering manager is something people rarely get training for. People tend to get stuck trying to do their old individual contributor job instead of doing what's best for the team. In this post, I will go over the books that helped me with that transition and gave great advice on how to become a better manager. These won't be deep dives, but rather some pieces from these books that I got a lot out of. I definitely recommend each of these as a full read through. The last one is the one I got the most value out of (so far). These books will also show a pattern of an important part of successful teams, which is psychological safety.
 
