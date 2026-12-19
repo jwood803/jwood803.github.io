@@ -117,7 +117,7 @@ document.addEventListener("DOMContentLoaded", function() {
     button.ariaLabel = 'Copy code to clipboard';
     button.innerText = copyText;
     button.addEventListener('click', function () {
-      let code = pre.querySelector('code').innerText;
+      let code = pre.querySelector('code').textContent;
       try {
         code = code.trimEnd();
       } catch (e) {
