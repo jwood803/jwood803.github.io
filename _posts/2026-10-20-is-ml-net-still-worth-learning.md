@@ -13,8 +13,15 @@ tags:
 - ai
 - C#
 date: 2026-10-20 21:19 -0400
+youtube_id: uMtZohOJ3lo
+video_date: 2026-10-28
+video_duration: PT8M6S
 ---
 In our new age of generative AI with LLMs such as [ChatGPT](https://chatgpt.com/) and [Claude](https://claude.ai/), one might assume that ML.NET is now obsolete. However, I'd argue that it's still worth learning even though AI continues to advance including ML.NET itself. In fact, it has distinct advantages that none of the LLMs do. ML.NET didn't die and is still under active development. However, it did grow into two different variations - the classic `Microsoft.ML` library to train and consume machine learning algorithms, and the `Microsoft.ML.Tokenizers` package that is plumbing for LLMs. 
+
+Prefer video? Here's the video version:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uMtZohOJ3lo" title="Is ML.NET Still Worth Learning in 2026? (vs LLMs)" frameborder="0" allowfullscreen></iframe>
 
 In this post, we will go over how you can do AI in .NET and where the state of ML.NET is today, where it still wins, where it doesn't, and how you can choose what Microsoft AI solution is best for you.
 

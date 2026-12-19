@@ -11,8 +11,15 @@ tags:
 - ".NET-10"
 - regression
 date: 2026-11-02 19:36 -0500
+youtube_id: F8FqfWDkLU8
+video_date: 2026-11-09
+video_duration: PT6M47S
 ---
 In this post, we will create a simple salary prediction ML.NET model. We will do this all in one C# file using file-based applications. Along the way we will go over some errors that you may run into while making your own model and how to fix them. The full code for this is on [GitHub](https://github.com/jwood803/MLNetPipelineRefresh). 
+
+Prefer video? Here's the video version:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F8FqfWDkLU8" title="Build Your First ML.NET Model in One C# File (.NET 10)" frameborder="0" allowfullscreen></iframe>
 
 ## Setting Up as a File-Based App
 When setting up a [file-based C# application]({% post_url 2026-10-03-file-based-apps-in-net-10-c-without-the-ceremony %}) the only thing needed is to create a C# file and name it `salary.cs`. File-based applications were introduced in the .NET 10 SDK so you would need that or a later version installed.

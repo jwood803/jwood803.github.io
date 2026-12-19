@@ -11,8 +11,15 @@ tags:
   - ".NET-10"
   - "tools"
   - "development"
+youtube_id: MMJGtarogQI
+video_date: 2026-10-12
+video_duration: PT8M13S
 ---
 When doing any kind of C# work, whether starting a new, big project, or doing a small console application to play around and put together a proof of concept, you always have to create a project for the simplest of apps. Even if you needed a utility script or tool the same ceremony of creating a project was still needed. However, as of .NET 10, that ceremony is no longer needed. Now we have file-based applications, where we only need `cs` files for our code to run using `dotnet run`.
+
+Prefer video? Here's the video version:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MMJGtarogQI" title="C# Without a .csproj: File-Based Apps, NuGet Packages and a Web API" frameborder="0" allowfullscreen></iframe>
 
 In this post, we will build a file-based application that will be an uptime checker. It will take in a list of URLs and check if they are still up and running. Here's what the output will look like:
 
